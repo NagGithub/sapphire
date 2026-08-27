@@ -1,0 +1,8 @@
+{
+  "name": "Eclipse Sapphire",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "ant init"
+}
